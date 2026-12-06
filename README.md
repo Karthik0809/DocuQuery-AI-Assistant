@@ -12,6 +12,8 @@ pinned: false
 
 # DocuQuery AI Assistant
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/DocuQuery-AI-Assistant)](https://www.versyka.com/model-retirements#badge)
+
 Gradio-based RAG application for querying PDF documents with hybrid retrieval (FAISS + BM25 + TF-IDF + reranking), Gemini generation, and optional Pinecone cloud search — with a **reproducible retrieval benchmark** showing **1.00 Recall@5** on clean queries, **+73pp robustness gain over dense-only retrieval under OCR noise**, and **~16ms retrieval latency** over 1,000 chunks.
 
 This project is domain-agnostic (works across general document types), with a simplified UI and improved readability for answers, previews, comparisons, and exports.
